@@ -23,7 +23,7 @@ To validate my theoretical approach, I liaised with vendors including Grass Vall
 The system was commissioned successfully, enabling seamless 4K playout with improved reliability and real-time diagnostics. The engineering director commended the clarity of my technical design and documentation, which became the blueprint for similar upgrades across regional sites. This experience reinforced my theoretical knowledge of digital media and IP-based transport, contributed to my Continuing Professional Development (CPD), and demonstrated how I apply and extend a sound theoretical base to deliver reliable, standards-driven solutions in my role.
 
 
-
+---
 
 
 
