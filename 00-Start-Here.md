@@ -39,7 +39,3 @@ Assessors are trained to identify non-authentic submissions.
 
 ---
 
-## ▶ Recommended Next Step
-
-Proceed to:
-➡ **How to Use This Wiki**
